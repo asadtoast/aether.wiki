@@ -19,6 +19,7 @@ Going from left to right top to bottom the functions are as follows:
 
 ## Tag Wiki
 Access to the personal wiki and its functions
+<br>
 Detailed info (here)[]
 <br><br>
 
@@ -37,6 +38,7 @@ For now you can sort by Imported date, Hash (Alphanumeric), File size, Duration,
 
 ## Processing functions
 Here you can find the searchbar based archive / delete and the dupplicate processing functions.
+<br>
 Detailed information (here)[]
 <br><br>
 
