@@ -20,7 +20,7 @@ Going from left to right top to bottom the functions are as follows:
 ## Tag Wiki
 Access to the personal wiki and its functions
 <br>
-Detailed info (here)[]
+Detailed info [here](https://github.com/asadtoast/aether/wiki/Tag-wiki)
 <br><br>
 
 ## Trash
@@ -39,7 +39,7 @@ For now you can sort by Imported date, Hash (Alphanumeric), File size, Duration,
 ## Processing functions
 Here you can find the searchbar based archive / delete and the dupplicate processing functions.
 <br>
-Detailed information (here)[]
+Detailed information [here](https://github.com/asadtoast/aether/wiki/Processing-functions)
 <br><br>
 
 ## Settings
