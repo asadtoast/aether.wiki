@@ -1,0 +1,1 @@
+By default the gallery will display nothing
