@@ -4,5 +4,5 @@ Welcome to the aether wiki!
 * [Initial setup](https://github.com/asadtoast/aether/wiki/Initial-setup)
 
 ## Main gallery
-* [Browsing media](url)
+* [Browsing media](https://github.com/asadtoast/aether/wiki/Browsing-media)
 Use the [tag wiki](url)
