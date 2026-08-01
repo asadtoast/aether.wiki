@@ -19,32 +19,32 @@ Going from left to right top to bottom the functions are as follows:
 
 ## Tag Wiki
 Access to the personal wiki and its functions
-<br>
+<br><br>
 
 ## Trash
 To keep the tag search function while in trash mode, I made it a toggle, that means you will still need to write at least one tag to display anything (ex: _system:everything_)
 When pressed, the trash icon will switch to red so you know you are searching within trashed files.
-<br>
+<br><br>
 
 ## Ascendent / descendent
 Self explanatory, this will morph to a reload icon when the selected sorting type is random.
-<br>
+<br><br>
 
 ## Sorting type
 For now you can sort by Imported date, Hash (Alphanumeric), File size, Duration, Framerate and Random.
-<br>
+<br><br>
 
 ## Processing functions
 Here you can find the searchbar based archive / delete and the dupplicate processing functions.
-<br>
+<br><br>
 
 ## Settings
 App settings
-<br>
+<br><br>
 
 ## Search bar
 The search bar works in the same fashion hydrus, you can search any namespaced tag you have in your system, _tag_ , _artist:_ , _system;_ , _meta;_ etc. Including multiple of them following the "contains all of them" logic ex: _tag1, separated tag, meta:something, system:filetype is not gif, system:untagged, system:duration > 1 seconds,_
-<br>
+<br><br>
 ## Media gallery
 The gallery is enabled with "infinite" scrolling so, as long as there are files to display you can keep scrolling.
 
@@ -68,7 +68,7 @@ In this interface you also have a couple of functions:
 * Trash selected
 
 The add / remove tag function is capable of adding / removing multiple tags at the same time following the same logic as the searchbar.
-<br>
+<br><br>
  
 ### **IMPORTANT**
 
