@@ -5,7 +5,7 @@ By default the gallery displays nothing
 <br><br>
 Going from left to right top to bottom the functions are as follows:
 
-* (Tag wiki)[]
+* Tag wiki
 * Is trash toggle
 * Ascendent / descendent
 * Sorting type
@@ -19,6 +19,7 @@ Going from left to right top to bottom the functions are as follows:
 
 ## Tag Wiki
 Access to the personal wiki and its functions
+Detailed info (here)[]
 <br><br>
 
 ## Trash
@@ -36,6 +37,7 @@ For now you can sort by Imported date, Hash (Alphanumeric), File size, Duration,
 
 ## Processing functions
 Here you can find the searchbar based archive / delete and the dupplicate processing functions.
+Detailed information (here)[]
 <br><br>
 
 ## Settings
@@ -70,7 +72,7 @@ In this interface you also have a couple of functions:
 The add / remove tag function is capable of adding / removing multiple tags at the same time following the same logic as the searchbar.
 <br><br>
  
-### **IMPORTANT**
+## **IMPORTANT**
 
 The gallery will load thumbnails in two different ways, for anything over "Gallery columns >= 3" all displayed thumbnails will use the preexisting hydrus thumbnails* for those files. Bear in mind that anything below that will be loaded at full resolution (within the same square), so files may take longer to load.
 
