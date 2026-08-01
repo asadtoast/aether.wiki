@@ -1,10 +1,13 @@
-Upon first boot, you will be promted to fill three fields, the address and port of your current hydrus install and its API key.
+Upon first boot, you will be prompted to fill three fields, the address and port of your current hydrus install and its API key.
 
 <img width="360" height="742" alt="initial_prompt" src="https://github.com/user-attachments/assets/e7dce1f2-3852-4ad4-a60c-d17a480ddaee" />
 
-Once all three are placed you can click the test connection to verify if the app is able to reach hydrus.
+Double check your hydrus client api *settings*
 
-Once you have selected the rest of your preferences you can scroll down and click the save and exit button 
+<img width="281" height="540" alt="Captura de pantalla 2026-07-30 172358" src="https://github.com/user-attachments/assets/0d3ab96c-e3aa-45ff-8dd0-0da0b10073ea" />
 
+Once all three are placed you can click the test connection to verify if the app is able to reach hydrus, if successfull you can scroll down and click save and exit
 
 <img width="360" height="722" alt="Screenshot_20260801_114341_Aether" src="https://github.com/user-attachments/assets/82d75341-9427-44ba-bd08-f4b7d49c3795" />
+
+If connection was not possible, check if by placing your hydrus ip:port in a browser loads the hydrus welcome page, if it doesn't, start from there. 
