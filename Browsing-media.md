@@ -50,7 +50,14 @@ App settings
 <br><br>
 
 ## Search bar
-The search bar works in the same fashion hydrus, you can search any namespaced tag you have in your system, _tag_ , _artist:_ , _system;_ , _meta;_ etc. Including multiple of them following the "contains all of them" logic ex: _tag1, separated tag, meta:something, system:filetype is not gif, system:untagged, system:duration > 1 seconds,_
+The search bar works in the same fashion hydrus, you can search any namespaced tag you have in your system, _tag_ , _artist:_ , _system;_ , _meta;_ etc. 
+<br>
+Including multiple of them following the "contains all of them" logic ex: _tag1, separated tag, meta:something, system:filetype is not gif, system:untagged, system:duration > 1 seconds,_
+<br>
+You can also expect every other tag search context on the app to provide the tag suggestions as you type.
+<br><br>
+
+<img width="360" height="732" alt="tag_suggestions_overlay" src="https://github.com/user-attachments/assets/151734fc-27b5-4847-bedb-796b2031fef1" />
 <br><br>
 
 ## Media gallery
@@ -58,7 +65,6 @@ The gallery is enabled with "infinite" scrolling so, as long as there are files 
 <br><br>
 <img width="360" height="732" alt="full_main_gallery" src="https://github.com/user-attachments/assets/0a2b2d04-d847-4484-ae07-d106b59f75fe" />
 <br><br>
-
 
 Click any thumbnail and the media viewer will appear. Based on the type of file you will see different layouts, but still fairly similar to each other.
 <br><br>
