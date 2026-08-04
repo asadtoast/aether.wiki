@@ -67,6 +67,9 @@ Click any thumbnail and the media viewer will appear. Based on the type of file 
 <img width="360" height="732" alt="webm_media" src="https://github.com/user-attachments/assets/087d21f0-6e19-4eb1-a58a-88d3bdba2605" />
 <br><br>
 
+All of them will have in common, at least the slideshow and delete icons located at the top right corner. And based on the filetype you will see a loop, mute, subtitles and media playback controls.
+<br>
+
 You can swipe left / right to view the previous / next file in the queue. And you can swipe up from the bottom of the screen to show the tag and info panel. 
 <br><br>
 <img width="360" height="732" alt="media_sideslide" src="https://github.com/user-attachments/assets/9fafb7b5-a278-4584-9b5c-ea3e9ad0db1b" />
@@ -79,7 +82,9 @@ On the tag info panel, you can bulk add tags by using the same sintaxis as in th
 <img width="360" height="732" alt="edit_tags_panel" src="https://github.com/user-attachments/assets/8c8b7355-913f-4874-81ac-8a76f01bf869" />
 <br><br>
 
-On this panel you can also do two more things, if you click the + icon next to the tag, it will be added to the gallery searchbar. And if you press the tag itself, the tag details panel will be displayed.
+On this panel you can also do a couple more things, if you click the + icon next to the tag, it will be added to the gallery searchbar. And if you press the tag itself, the tag details panel will be displayed. 
+Below that you can find a simple Danbooru file scraper to try and retrieve tags based of of the md5 hash of the file, if any are found you will be prompted to add them to the file.
+Also, the info panel, here some relevant information for the file will be displayed.
 
 While on the gallery you can select multiple files by press holding onto a file and the select menu will appear.
 <br><br>
