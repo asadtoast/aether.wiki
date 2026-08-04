@@ -1,8 +1,11 @@
 <br>
-By default the gallery displays nothing
+By default the gallery displays nothing. You can display stuff by searching tags in the searchbar.
 <br><br>
+
 <img width="360" height="732" alt="main_gallery" src="https://github.com/user-attachments/assets/6d540827-ad66-40b0-a8cc-048db0d0eb68" />
+<img width="360" height="732" alt="full_main_gallery" src="https://github.com/user-attachments/assets/112e2bd0-56f0-425f-acd2-70061e33ea57" />
 <br><br>
+
 Going from left to right top to bottom the functions are as follows:
 
 * Tag wiki
@@ -57,7 +60,7 @@ While on the gallery you can select multiple files by press holding onto a file 
 <img width="360" height="732" alt="select_dialog" src="https://github.com/user-attachments/assets/90330c72-e0cb-4f1c-b54c-040a83d68eba" />
 <br><br>
 
-There are two ways to work with the select function, you can either select manually individual files like you would on your phone or you can create a range (same like selecting with the shift key on windows) by press holding to a second file to select everyhting in between your first and second file. 
+There are two ways to work with the select function, you can either select manually individual files like you would on your phone or you can create a range (same like selecting with the shift key on windows) by press holding to a second file to select everything in between your first and second file. 
 <br><br>
 <img width="360" height="732" alt="single_select" src="https://github.com/user-attachments/assets/d4a0a393-d1c3-4a6f-a0da-6d4f8ea28fe5" />
 <img width="360" height="732" alt="range_select" src="https://github.com/user-attachments/assets/a629b2fa-a4cd-4850-8d05-862824710a95" />
