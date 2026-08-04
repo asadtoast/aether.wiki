@@ -52,10 +52,34 @@ App settings
 ## Search bar
 The search bar works in the same fashion hydrus, you can search any namespaced tag you have in your system, _tag_ , _artist:_ , _system;_ , _meta;_ etc. Including multiple of them following the "contains all of them" logic ex: _tag1, separated tag, meta:something, system:filetype is not gif, system:untagged, system:duration > 1 seconds,_
 <br><br>
+
 ## Media gallery
 The gallery is enabled with "infinite" scrolling so, as long as there are files to display you can keep scrolling.
+<br><br>
+<img width="360" height="732" alt="full_main_gallery" src="https://github.com/user-attachments/assets/0a2b2d04-d847-4484-ae07-d106b59f75fe" />
+<br><br>
+
+
+Click any thumbnail and the media viewer will appear. Based on the type of file you will see different layouts, but still fairly similar to each other.
+<br><br>
+<img width="360" height="732" alt="mp4_media" src="https://github.com/user-attachments/assets/67bba219-dc57-4015-b3a7-0c39e9a8f72b" />
+<img width="360" height="732" alt="jpg_media" src="https://github.com/user-attachments/assets/f497ad68-3369-4953-af06-f63e07f0d3b3" />
+<img width="360" height="732" alt="webm_media" src="https://github.com/user-attachments/assets/087d21f0-6e19-4eb1-a58a-88d3bdba2605" />
+<br><br>
+
+You can swipe left / right to view the previous / next file in the queue. And you can swipe up from the bottom of the screen to show the tag and info panel. 
+<br><br>
+<img width="360" height="732" alt="media_sideslide" src="https://github.com/user-attachments/assets/9fafb7b5-a278-4584-9b5c-ea3e9ad0db1b" />
+<img width="360" height="732" alt="viewer_info_panel" src="https://github.com/user-attachments/assets/79ef7710-68b7-44a7-9b6f-b88e3413f191" />
+<br><br>
+
+On the tag info panel, you can bulk add tags by using the same sintaxis as in the gallery searchbar, separated by commas. And right next to that button you can press the edit button to bulk remove them from the list (_remember to click the green tick icon to confirm changes_)
 <br>
-Click any thumbnail and the media viewer will appear. Based on the type of file you will see different layouts
+
+<img width="360" height="732" alt="edit_tags_panel" src="https://github.com/user-attachments/assets/8c8b7355-913f-4874-81ac-8a76f01bf869" />
+<br><br>
+
+On this panel you can also do two more things, if you click the + icon next to the tag, it will be added to the gallery searchbar. And if you press the tag itself, the tag details panel will be displayed.
 
 While on the gallery you can select multiple files by press holding onto a file and the select menu will appear.
 <br><br>
