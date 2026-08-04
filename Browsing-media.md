@@ -54,6 +54,8 @@ The search bar works in the same fashion hydrus, you can search any namespaced t
 <br><br>
 ## Media gallery
 The gallery is enabled with "infinite" scrolling so, as long as there are files to display you can keep scrolling.
+<br>
+Click any thumbnail and the media viewer will appear. Based on the type of file you will see different layouts
 
 While on the gallery you can select multiple files by press holding onto a file and the select menu will appear.
 <br><br>
