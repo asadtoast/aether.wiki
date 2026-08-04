@@ -12,6 +12,7 @@ Going from left to right top to bottom you have the following;
 * Searchbar
 ---
 * Scrollable tag dictionary
+* Add to search + icon
 ---
 * Add new tag button
 <br><br>
@@ -120,6 +121,10 @@ This allows you to search a tag as a shortened version or by a different word.
 
 ### External references
 Here you can add multiple references from different sources including the tag it references and or the romaji version of said tag.
+<br><br>
+
+## Add to search + button
+The + icon next to the tag, will add it to the main gallery searchbar, you can add multiple of them.
 <br><br>
 
 ## Add tag button
