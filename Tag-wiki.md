@@ -34,7 +34,7 @@ Here you have four options, two import related and two backup related.
 <img width="360" height="732" alt="fullsync" src="https://github.com/user-attachments/assets/faf58041-ffa9-42ec-a080-3dd830b563b8" />
 <br><br>
 
-The first two are for either manually importing tags or syncing everything within the latin alphanumerical alphabet. Tags written in other alphabets are currently not supported (unless manually imported through the special/individual import option in the menu) unless imported through the special/individual tag import.
+The first two are for either manually importing tags or syncing everything within the latin alphanumerical alphabet. Tags written in other alphabets are currently not supported (unless manually imported through the special/individual import option in the menu). The full sync button also, serves as a way to update all tag filecounts.
 
 The second two are related to backups, you can either force a manual backup to hydrus, or restore from it.
 <br><br>
