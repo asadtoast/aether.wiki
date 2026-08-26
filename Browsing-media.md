@@ -66,12 +66,14 @@ The gallery is enabled with "infinite" scrolling so, as long as there are files 
 <img width="360" height="732" alt="full_main_gallery" src="https://github.com/user-attachments/assets/0a2b2d04-d847-4484-ae07-d106b59f75fe" />
 <br><br>
 
+### Fullscreen viewer
 Click any thumbnail and the media viewer will appear. Based on the type of file you will see different layouts, but still fairly similar to each other.
 <br><br>
 <img width="360" height="732" alt="mp4_media" src="https://github.com/user-attachments/assets/91547e40-f958-453b-8f8f-bfdfa127d7d0" />
 <img width="360" height="732" alt="jpg_media" src="https://github.com/user-attachments/assets/f497ad68-3369-4953-af06-f63e07f0d3b3" />
 <img width="360" height="732" alt="webm_media" src="https://github.com/user-attachments/assets/087d21f0-6e19-4eb1-a58a-88d3bdba2605" />
 <br><br>
+
 
 All of them will have in common, at least the slideshow and delete icons located at the top right corner. And based on the filetype you will see a loop, mute, subtitles and media playback controls.
 <br><br>
@@ -83,8 +85,6 @@ You can swipe left / right to view the previous / next file in the queue. And yo
 <img width="360" height="732" alt="viewr_info_panel" src="https://github.com/user-attachments/assets/8a6598cc-498c-4636-a492-d789063b4777" />
 <br><br>
 
-Above the file info you can find two more buttons, a scrape tags and a inbox, archive and trash button.
-<br>
 
 On the tag info panel, you can bulk add tags by using the same sintaxis as in the gallery searchbar, separated by commas. And right next to that button you can press the edit button to bulk remove them from the list (_remember to click the green tick icon to confirm changes_)
 <br>
@@ -93,27 +93,42 @@ On the tag info panel, you can bulk add tags by using the same sintaxis as in th
 <br><br>
 
 On this panel you can also do a couple more things, if you click the + icon next to the tag, it will be added to the gallery searchbar. And if you press the tag itself, the tag details panel will be displayed. 
-Below that you can find a simple Danbooru file scraper to try and retrieve tags based of of the md5 hash of the file, if any are found you will be prompted to add them to the file.
+
+Below that you can find two more buttons, a scrape tags and a inbox, archive and trash button. Over time different publicly available api parsers will be added to this context, for right now you can only parse from danbooru.
+<br><br>
+
+<img width="360" height="732" alt="scraper_dialog" src="https://github.com/user-attachments/assets/14471e59-5f0c-4050-82f7-cfa49a04a641" />
+<img width="360" height="732" alt="viewer_info_panel_options" src="https://github.com/user-attachments/assets/db5db268-3c26-4ac3-8d25-728d977bba7c" />
+<br><br>
+
 Also, the info panel, here some relevant information for the file will be displayed.
+
+
+
+### Main gallery
 
 While on the gallery you can select multiple files by press holding onto a file and the select menu will appear.
 <br><br>
-<img width="360" height="732" alt="select_dialog" src="https://github.com/user-attachments/assets/90330c72-e0cb-4f1c-b54c-040a83d68eba" />
+<img width="360" height="732" alt="select_dialog" src="https://github.com/user-attachments/assets/7178cd05-971f-42e8-8393-6e33f7a64896" />
+<br><br><br>
+
+There are two ways to work with the select function, you can either select manually individual files like you would on your phone or you can create a range (same like selecting with the shift key on windows) by press holding to a second file to select everything in between your first and second file.
 <br><br>
 
-There are two ways to work with the select function, you can either select manually individual files like you would on your phone or you can create a range (same like selecting with the shift key on windows) by press holding to a second file to select everything in between your first and second file. 
+There is a slight difference between this and the windows function, here the select range works between the last selected and wherever you hold click next, that means you could select three or four sparse files then select a range, some more files, then another range... 
 <br><br>
-<img width="360" height="732" alt="single_select" src="https://github.com/user-attachments/assets/d4a0a393-d1c3-4a6f-a0da-6d4f8ea28fe5" />
-<img width="360" height="732" alt="range_select" src="https://github.com/user-attachments/assets/a629b2fa-a4cd-4850-8d05-862824710a95" />
+
+<img width="360" height="732" alt="individual_select" src="https://github.com/user-attachments/assets/d74f44f4-a1af-4894-878c-7005d3acb8ff" />
+<img width="360" height="732" alt="range_select" src="https://github.com/user-attachments/assets/6626be94-b0ca-4e44-8886-b23c660614e9" />
 <br><br>
 
 In this interface you also have a couple of functions:
-* Cancel
-* Selected display
-* Add / remove tag function
-* Inbox selected
-* Archive selected
+* Add / remove tag from selected
+* Link selected as related
 * Trash selected
+* Archive selected
+* Inbox selected
+
 
 The add / remove tag function is capable of adding / removing multiple tags at the same time following the same logic as the searchbar.
 <br><br>
