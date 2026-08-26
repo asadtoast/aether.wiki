@@ -65,10 +65,10 @@ To make life easier I also added the capacity to add aliases to tags, to for exa
 <img width="360" height="732" alt="alias_reference" src="https://github.com/user-attachments/assets/15536ee8-025d-4d57-8c58-4e1e1c333d0f" />
 <br><br>
 
-If you click any tag from the dictionary the tag details context should appear. 
+If you click any tag from the dictionary the tag details context should appear.  
 <br><br>
 
-<img width="360" height="732" alt="tag_details" src="https://github.com/user-attachments/assets/5126fac3-c961-4112-8102-8dc7a2c25976" />
+<img width="360" height="732" alt="tag_details" src="https://github.com/user-attachments/assets/fa73681e-2f41-4c2d-96e3-9c7fe9a43568" />
 <br><br>
 
 Again, left to right top to bottom, you have the following:
@@ -99,8 +99,8 @@ Currently this will only hide the tag from the main tag wiki. (_Maybe I will rol
 Opens the tag edit dialog. In this dialog you can add as much information as you want and, if the tag you are currently viewing has no files containing it and you wish to, you can remove it from the wiki. 
 <br><br>
 
-<img width="360" height="732" alt="edit_tag_1_2" src="https://github.com/user-attachments/assets/f8a171c0-1880-4080-a818-3c48437eb403" />
-<img width="360" height="732" alt="edit_tag_2_2" src="https://github.com/user-attachments/assets/1c147788-c20c-4432-9c0a-ee0fa728c0c1" />
+<img width="360" height="732" alt="edit_tag_1" src="https://github.com/user-attachments/assets/e5daae09-41ed-4b3c-9ab8-6cb8fbc29f7a" />
+<img width="360" height="732" alt="edit_tag_2" src="https://github.com/user-attachments/assets/0e19bc98-8873-4326-bba6-444aa7b8e1ea" />
 <br><br>
 
 ### Tag examples
@@ -120,7 +120,7 @@ This allows you to search a tag as a shortened version or by a different word.
 <br><br>
 
 ### External references
-Here you can add multiple references from different sources including the tag it references and or the romaji version of said tag.
+Here you can add multiple references from different sources including the tag it references and or the romaji version of said tag. URL icons will automaticaly appear based on the site you add
 <br><br>
 
 ## Add to search + button
