@@ -3,7 +3,7 @@ By default the gallery displays nothing. You can display stuff by searching tags
 <br><br>
 
 <img width="360" height="732" alt="main_gallery" src="https://github.com/user-attachments/assets/6d540827-ad66-40b0-a8cc-048db0d0eb68" />
-<img width="360" height="732" alt="full_main_gallery" src="https://github.com/user-attachments/assets/112e2bd0-56f0-425f-acd2-70061e33ea57" />
+<img width="360" height="732" alt="full_maingallery" src="https://github.com/user-attachments/assets/76813c19-f89c-487b-8aa7-529b8dcd395d" />
 <br><br>
 
 Going from left to right top to bottom the functions are as follows:
@@ -40,7 +40,7 @@ For now you can sort by Imported date, Hash (Alphanumeric), File size, Duration,
 <br><br>
 
 ## Processing functions
-Here you can find the searchbar based archive / delete and the dupplicate processing functions.
+Here you can find the searchbar based archive / delete, the dupplicate processing and the new group alternate processing.
 <br>
 Detailed information [here](https://github.com/asadtoast/aether/wiki/Processing-functions)
 <br><br>
@@ -68,19 +68,23 @@ The gallery is enabled with "infinite" scrolling so, as long as there are files 
 
 Click any thumbnail and the media viewer will appear. Based on the type of file you will see different layouts, but still fairly similar to each other.
 <br><br>
-<img width="360" height="732" alt="mp4_media" src="https://github.com/user-attachments/assets/67bba219-dc57-4015-b3a7-0c39e9a8f72b" />
+<img width="360" height="732" alt="mp4_media" src="https://github.com/user-attachments/assets/91547e40-f958-453b-8f8f-bfdfa127d7d0" />
 <img width="360" height="732" alt="jpg_media" src="https://github.com/user-attachments/assets/f497ad68-3369-4953-af06-f63e07f0d3b3" />
 <img width="360" height="732" alt="webm_media" src="https://github.com/user-attachments/assets/087d21f0-6e19-4eb1-a58a-88d3bdba2605" />
 <br><br>
 
 All of them will have in common, at least the slideshow and delete icons located at the top right corner. And based on the filetype you will see a loop, mute, subtitles and media playback controls.
-<br>
+<br><br>
 
-You can swipe left / right to view the previous / next file in the queue. And you can swipe up from the bottom of the screen to show the tag and info panel. 
+You can swipe left / right to view the previous / next file in the queue. And you can swipe up from the bottom of the screen to show the alternates, tag and info panel. 
 <br><br>
+
 <img width="360" height="732" alt="media_sideslide" src="https://github.com/user-attachments/assets/9fafb7b5-a278-4584-9b5c-ea3e9ad0db1b" />
-<img width="360" height="732" alt="viewer_info_panel" src="https://github.com/user-attachments/assets/79ef7710-68b7-44a7-9b6f-b88e3413f191" />
+<img width="360" height="732" alt="viewr_info_panel" src="https://github.com/user-attachments/assets/8a6598cc-498c-4636-a492-d789063b4777" />
 <br><br>
+
+Above the file info you can find two more buttons, a scrape tags and a inbox, archive and trash button.
+<br>
 
 On the tag info panel, you can bulk add tags by using the same sintaxis as in the gallery searchbar, separated by commas. And right next to that button you can press the edit button to bulk remove them from the list (_remember to click the green tick icon to confirm changes_)
 <br>
