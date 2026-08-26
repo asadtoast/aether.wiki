@@ -1,5 +1,6 @@
-<img width="360" height="732" alt="settings_01" src="https://github.com/user-attachments/assets/ce46ab3b-cd2e-4ddb-a488-a450d8b7907d" />
-<img width="360" height="732" alt="settings_02" src="https://github.com/user-attachments/assets/71250bb1-8b49-4f90-8918-c051ec136b67" />
+
+<img width="360" height="732" alt="settings_1" src="https://github.com/user-attachments/assets/9ca625e5-ba82-42a4-8383-9160f27cb207" />
+<img width="360" height="732" alt="settings_2" src="https://github.com/user-attachments/assets/e99fb1b7-7ca5-4c7b-bbf9-b0db4c1ff153" />
 <br><br>
 
 Here you can adjust some general settings for the app:
