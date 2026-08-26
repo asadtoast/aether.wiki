@@ -68,7 +68,7 @@ To make life easier I also added the capacity to add aliases to tags, to for exa
 If you click any tag from the dictionary the tag details context should appear.  
 <br><br>
 
-<img width="360" height="732" alt="tag_details" src="https://github.com/user-attachments/assets/fa73681e-2f41-4c2d-96e3-9c7fe9a43568" />
+<img width="360" height="732" alt="tag_details" src="https://github.com/user-attachments/assets/4aecbc1b-53af-4ae8-a0c8-6a2d6dedaf54" />
 <br><br>
 
 Again, left to right top to bottom, you have the following:
