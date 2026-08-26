@@ -1,11 +1,11 @@
-Here you can currently use two functions
-<br>
-
-<img width="360" height="732" alt="processing_options" src="https://github.com/user-attachments/assets/770b19bb-6610-4a09-83f3-ec532fd9266b" />
+Here you can process files in three different ways
 <br><br>
+<img width="360" height="732" alt="processing_options" src="https://github.com/user-attachments/assets/107f7d07-9a4f-4e48-92e6-d6adf940f641" />
+
 
 * Archive / delete
 * Duplicate processing
+* Group dupplicate processing
 <br><br>
 
 
@@ -19,7 +19,8 @@ Along with this there are two other conveniences, a top center "remaining" count
 This panel will display relevant information based on the filetype, like your filesize, resolution, tag count, duration, framerate...
 <br>
 
-<img width="360" height="732" alt="archive_delete_example" src="https://github.com/user-attachments/assets/409dd3dd-a006-4829-8596-50902632533f" />
+
+<img width="360" height="732" alt="archive_delete_example" src="https://github.com/user-attachments/assets/cbbd9761-4bbd-4f53-acc0-7fbb9d02d793" />
 <br><br>
 
 ## Duplicate processing
@@ -43,15 +44,35 @@ Your choices are a little bit more limited than hydrus but should be plenty for 
 * Skip ( Skips pair, and will be reloaded on the next batch on the queue )
 <br>
 
-Currently batches are conformed by fifteen pairs. 
+<img width="360" height="732" alt="dup_processing_A" src="https://github.com/user-attachments/assets/844f6f72-394d-442b-875c-5a86e17c2f39" />
+<img width="360" height="732" alt="dup_processing_B" src="https://github.com/user-attachments/assets/47cefb87-bc76-4665-8344-8ba5b4179547" />
 
-
-
-
-
-<img width="360" height="732" alt="dup_processing_a" src="https://github.com/user-attachments/assets/afb79fc1-9560-4dbc-bbd8-194b65451edc" />
-<img width="360" height="732" alt="dup_processing_b" src="https://github.com/user-attachments/assets/4fe29b2b-2c56-4090-8d4c-c40cfbd4ba15" />
 <br><br>
+
+## Group duplicate processing
+This page allows you to batch process bigger amounts of related files.
+You can move quickly between files by pressing either on the left or right of the screen. 
+<br>
+
+As of right now, this function is in a primitive state, meaning that the options available to do stuff with alternates are fairly limited. This is mainly a way to go through duplicated / related files way faster than comparing them to each other on the normal duplicate processing.
+<br>
+
+Available options are as follows:
+* Set king (establishes the others as peasants)
+* Alternates (establishes the related relationship for all displayed files)
+* Skip (skips to the next one, and will be reloaded in the next loaded batch)
+* Delete this (this WILL delete only the currently displayed file, not remove from the group, DELETE)
+* Delete all (all files will be sent to the trash)
+* False Pos. (breaks the relation between the displayed files)
+<br>
+
+<img width="360" height="732" alt="group_alternate_processing_1" src="https://github.com/user-attachments/assets/96328c87-022d-496d-b70a-6600b321985e" />
+<img width="360" height="732" alt="group_alternate_processing_2" src="https://github.com/user-attachments/assets/9c825387-f7ea-48dd-af3e-a868544256d4" />
+<img width="360" height="732" alt="group_alternate_processing_3" src="https://github.com/user-attachments/assets/873691c7-489f-4899-8e98-eb32b0ca4f95" />
+
+
+<br><br>
+
 
 Note that, to get duplicates you need to process your gallery through the hydrus duplicate preparation process.
 <br>
