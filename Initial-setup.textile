@@ -1,13 +1,15 @@
 Upon first boot, you will be prompted to fill three fields, the address and port of your current hydrus install and its API key.
 
-<img width="360" height="742" alt="initial_prompt" src="https://github.com/user-attachments/assets/e7dce1f2-3852-4ad4-a60c-d17a480ddaee" />
+<img width="360" height="732" alt="settings_1" src="https://github.com/user-attachments/assets/71ab7fd3-077c-48ec-b569-69e9f7cd1c24" />
+<br>
 
 Double check your hydrus client api *settings*
 
-<img width="281" height="540" alt="hydrus_clientapi_settings" src="https://github.com/user-attachments/assets/cb9ee622-b682-4d69-8ea8-5cdbe0812a52" />
+<img width="360" height="732" alt="hydrus_clientapi_settings" src="https://github.com/user-attachments/assets/cb9ee622-b682-4d69-8ea8-5cdbe0812a52" />
 
 Once all three are placed you can click the test connection to verify if the app is able to reach hydrus, if successfull you can scroll down and click save and exit
-
-<img width="360" height="722" alt="scroll_down" src="https://github.com/user-attachments/assets/9dc5cce1-d6af-4a01-b545-3ece23bdd282" />
+<img width="360" height="732" alt="settings_connection_success" src="https://github.com/user-attachments/assets/bb554ef7-baed-4483-b075-506628104fd2" />
+<img width="360" height="732" alt="settings_connection_error" src="https://github.com/user-attachments/assets/eb8823d4-cc79-4677-9cc2-9579551f0ff9" />
+<br>
 
 If connection was not possible, check if by placing your hydrus ip:port in a browser loads the hydrus welcome page, if it doesn't, start from there. 
