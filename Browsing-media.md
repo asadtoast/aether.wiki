@@ -40,13 +40,20 @@ For now you can sort by Imported date, Hash (Alphanumeric), File size, Duration,
 <br><br>
 
 ## Processing functions
-Here you can find the searchbar based archive / delete, the dupplicate processing and the new group alternate processing.
+Here you can find the upload files, the searchbar based archive / delete, the dupplicate processing and the group alternate processing.
 <br>
 Detailed information [here](https://github.com/asadtoast/aether/wiki/Processing-functions)
 <br><br>
 
+<img width="360" height="732" alt="v6 2 1_processing_options" src="https://github.com/user-attachments/assets/433d25aa-2abe-43fb-b331-f0c7d326e251" />
+<br><br>
+
+
 ## Settings
-App settings
+All settings for the app are contained here.
+<br>
+
+More info [here](https://github.com/asadtoast/aether/wiki/Settings)
 <br><br>
 
 ## Search bar
@@ -57,7 +64,7 @@ Including multiple of them following the "contains all of them" logic ex: _tag1,
 You can also expect every other tag search context on the app to provide the tag suggestions as you type.
 <br><br>
 
-<img width="360" height="732" alt="tag_suggestions_overlay" src="https://github.com/user-attachments/assets/151734fc-27b5-4847-bedb-796b2031fef1" />
+<img width="360" height="732" alt="v6 2 1_searchbar" src="https://github.com/user-attachments/assets/b4dc5e00-7455-499a-a83d-1c7466b5f9ea" />
 <br><br>
 
 ## Media gallery
@@ -75,21 +82,29 @@ Click any thumbnail and the media viewer will appear. Based on the type of file 
 <br><br>
 
 
-All of them will have in common, at least the slideshow and delete icons located at the top right corner. And based on the filetype you will see a loop, mute, subtitles and media playback controls.
+All of them will have in common, at least the slideshow and delete icons located at the top right corner. And based on the filetype you will see a loop, mute (with memory across all media that defaults to mute on startup), subtitles and media playback controls.
 <br><br>
 
 You can swipe left / right to view the previous / next file in the queue. And you can swipe up from the bottom of the screen to show the alternates, tag and info panel. 
 <br><br>
 
-<img width="360" height="732" alt="media_sideslide" src="https://github.com/user-attachments/assets/9fafb7b5-a278-4584-9b5c-ea3e9ad0db1b" />
-<img width="360" height="732" alt="viewr_info_panel" src="https://github.com/user-attachments/assets/8a6598cc-498c-4636-a492-d789063b4777" />
+<img width="360" height="732" alt="v6 2 1_fullscreenviewer01" src="https://github.com/user-attachments/assets/0dc99301-89f8-4be4-a4cb-79c7e4d5e3da" />
+<img width="360" height="732" alt="v6 2 1_fullscreenviewer02" src="https://github.com/user-attachments/assets/0bbe25f3-18bb-4442-b99c-16c696ec765e" />
+<img width="360" height="732" alt="v6 2 1_fullscreenviewer03" src="https://github.com/user-attachments/assets/0793381a-08f5-423a-ab61-cbcc6dc72dbe" />
 <br><br>
 
 
-On the tag info panel, you can bulk add tags by using the same sintaxis as in the gallery searchbar, separated by commas. And right next to that button you can press the edit button to bulk remove them from the list (_remember to click the green tick icon to confirm changes_)
+On the tag info panel, you can bulk add tags by using the same sintaxis as in the gallery searchbar, separated by commas.
 <br>
 
-<img width="360" height="732" alt="edit_tags_panel" src="https://github.com/user-attachments/assets/8c8b7355-913f-4874-81ac-8a76f01bf869" />
+There is a copy button and a paste button next to searchbar (this is not plaintext and only works within the app for now, and the paste button replaces the copy button once you click edit).
+<br>
+
+And right next to that button you can press the edit button to bulk remove them from the list (_remember to click the green tick icon to confirm changes_)
+<br>
+
+<img width="360" height="732" alt="v6 2 1_copyfunction" src="https://github.com/user-attachments/assets/393d88f1-51ea-4947-804a-0ce28220dfe0" />
+<img width="360" height="732" alt="v6 2 1_pastefunction" src="https://github.com/user-attachments/assets/e74f4fa6-6259-47e5-8b2f-09a0e4a066f4" />
 <br><br>
 
 On this panel you can also do a couple more things, if you click the + icon next to the tag, it will be added to the gallery searchbar. And if you press the tag itself, the tag details panel will be displayed. 
@@ -122,6 +137,7 @@ There is a slight difference between this and the windows function, here the sel
 <img width="360" height="732" alt="range_select" src="https://github.com/user-attachments/assets/6626be94-b0ca-4e44-8886-b23c660614e9" />
 <br><br>
 
+
 In this interface you also have a couple of functions:
 * Add / remove tag from selected
 * Link selected as related
@@ -131,6 +147,9 @@ In this interface you also have a couple of functions:
 
 
 The add / remove tag function is capable of adding / removing multiple tags at the same time following the same logic as the searchbar.
+<br>
+
+<img width="360" height="732" alt="v6 2 1_addremovetoselected" src="https://github.com/user-attachments/assets/c47b84f4-3a16-4f54-8f3c-8696ddfd9cf7" />
 <br><br>
  
 ## **IMPORTANT**
