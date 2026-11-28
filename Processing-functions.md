@@ -1,13 +1,31 @@
-Here you can process files in three different ways
+Here you can process files in four different ways:
 <br><br>
-<img width="360" height="732" alt="processing_options" src="https://github.com/user-attachments/assets/107f7d07-9a4f-4e48-92e6-d6adf940f641" />
+<img width="360" height="732" alt="v6 2 1_processing_options" src="https://github.com/user-attachments/assets/f14950d7-0048-4c97-966d-ac341f2e2157" />
 
-
+* Upload files
 * Archive / delete
 * Duplicate processing
 * Group dupplicate processing
 <br><br>
 
+## Upload files
+Allows you to upload any amount/type of files to hydrus with some options;
+
+**_Delete originals after upload_**: will delete the selected files from your local storage only when the files have been succesfully uploaded.
+
+
+**_Force reupload if previously deleted_**: even if the files are still in the trash, this will reupload and permanently delete the other and cleanup all previous tags/relations associated with the file.
+
+Any amount of tags can be added to all files on upload even if not present on the wiki. Ex: _at, series:the cat, character:cat, system:no sound..._
+
+**_Upload as ordered sequence_**: If uploading related files, you can define their relation but selecting a category as to which they can be assigned (this categories can be freely modified on the settings menu as well as what you want to call each item, be it a page, a fold, and item, a version...). When placing a title you will be notified if there is set already named the same to prevent you from combining multiple different sets.
+
+**_Link files as Hydrus Alternates_**: This will preestablish a relation between all selected files to avoid going through the duplicate processing filter between themselves.
+<br><br>
+
+<img width="360" height="732" alt="v6 2 1_uploadfiles01" src="https://github.com/user-attachments/assets/b1972016-77cc-4410-a86b-7147594391f5" />
+<img width="360" height="732" alt="v6 2 1_uploadfiles02" src="https://github.com/user-attachments/assets/777946bd-e2ff-4d10-8530-40a76bb998bd" />
+<br><br>
 
 ## Archive / delete
 In a similar fashion to hydrus you get four options, go back, skip, archive and delete. There is a slight difference in behaviour compared to hydrus, decisions are applied as you go, that means if you close the app the changes are already processed, only when going back decisions are reverted (_or reapplied if you will..._)
@@ -38,14 +56,15 @@ Your choices are a little bit more limited than hydrus but should be plenty for 
 * A is better ( Discards the other )
 * B is better ( Discards the other )
 * Alternates ( Marks them as related )
-* False positives ( Discards them as a match )
 * Delete both ( Sends both to trash )
+* False positives ( Discards them as a match )
 * Undo ( Goes back )
 * Skip ( Skips pair, and will be reloaded on the next batch on the queue )
 <br>
 
-<img width="360" height="732" alt="dup_processing_A" src="https://github.com/user-attachments/assets/844f6f72-394d-442b-875c-5a86e17c2f39" />
-<img width="360" height="732" alt="dup_processing_B" src="https://github.com/user-attachments/assets/47cefb87-bc76-4665-8344-8ba5b4179547" />
+
+<img width="360" height="732" alt="v6 2 1_duplicateprocessing02" src="https://github.com/user-attachments/assets/ed0192d7-7c75-4d96-b601-aca925d02d96" />
+<img width="360" height="732" alt="v6 2 1_duplicateprocessing01" src="https://github.com/user-attachments/assets/c516ff3f-9736-474f-922a-775d3ea09e28" />
 
 <br><br>
 
@@ -66,11 +85,10 @@ Available options are as follows:
 * False Pos. (breaks the relation between the displayed files)
 <br>
 
-<img width="360" height="732" alt="group_alternate_processing_1" src="https://github.com/user-attachments/assets/96328c87-022d-496d-b70a-6600b321985e" />
-<img width="360" height="732" alt="group_alternate_processing_2" src="https://github.com/user-attachments/assets/9c825387-f7ea-48dd-af3e-a868544256d4" />
-<img width="360" height="732" alt="group_alternate_processing_3" src="https://github.com/user-attachments/assets/873691c7-489f-4899-8e98-eb32b0ca4f95" />
 
-
+<img width="360" height="732" alt="v6 2 1_groupduplicateprocessing01" src="https://github.com/user-attachments/assets/82e633ec-2286-40cc-ab5f-9faeffa820f5" />
+<img width="360" height="732" alt="v6 2 1_groupduplicateprocessing02" src="https://github.com/user-attachments/assets/80f92f0e-7e8c-483d-af51-7d3b499a9d0a" />
+<img width="360" height="732" alt="v6 2 1_groupduplicateprocessing03" src="https://github.com/user-attachments/assets/1a25108e-42ce-4eb9-9f7c-7f72d1654688" />
 <br><br>
 
 
