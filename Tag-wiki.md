@@ -1,7 +1,7 @@
 This is the tag wiki, a personal, private, hydrus stored dictionary. 
 <br>
 ## Overview
-<img width="360" height="732" alt="overview" src="https://github.com/user-attachments/assets/6806d84e-a168-410e-82e8-296f61a3fbdf" />
+<img width="360" height="732" alt="v6 2 1_tagwiki" src="https://github.com/user-attachments/assets/96714660-f887-4024-b71a-603b4822ea74" />
 <br><br>
 
 Going from left to right top to bottom you have the following;
@@ -24,8 +24,11 @@ Pretty self explanatory
 ## Hide / show tag categories
 As of right now I have added some standard categories, I plan to change this in the future to be based of the prexisting hydrus tag categories instead of an arbitrary list. 
 <br>
-You can currently toggle visibility for Creator, Artis, Series, Copyright, Character, General, System and Meta. (And the option to display muted tags)
+You can currently toggle visibility for Creator, Artist, Series, Copyright, Sequences, Character, General, Pages, System and Meta. (And the option to display muted tags)
 <br><br>
+<img width="360" height="732" alt="v6 2 1_categories" src="https://github.com/user-attachments/assets/7c7a0088-5d2a-487e-95ea-c9d1330d10a4" />
+<br><br>
+
 
 ## Tag processes
 Here you have four options, two import related and two backup related.
@@ -68,7 +71,7 @@ To make life easier I also added the capacity to add aliases to tags, to for exa
 If you click any tag from the dictionary the tag details context should appear.  
 <br><br>
 
-<img width="360" height="732" alt="tag_details" src="https://github.com/user-attachments/assets/4aecbc1b-53af-4ae8-a0c8-6a2d6dedaf54" />
+<img width="360" height="732" alt="v6 2 1_tagdescription" src="https://github.com/user-attachments/assets/3adca27e-4500-4f83-899e-23c585d90c3c" />
 <br><br>
 
 Again, left to right top to bottom, you have the following:
@@ -99,8 +102,8 @@ Currently this will only hide the tag from the main tag wiki. (_Maybe I will rol
 Opens the tag edit dialog. In this dialog you can add as much information as you want and, if the tag you are currently viewing has no files containing it and you wish to, you can remove it from the wiki. 
 <br><br>
 
-<img width="360" height="732" alt="edit_tag_1" src="https://github.com/user-attachments/assets/e5daae09-41ed-4b3c-9ab8-6cb8fbc29f7a" />
-<img width="360" height="732" alt="edit_tag_2" src="https://github.com/user-attachments/assets/0e19bc98-8873-4326-bba6-444aa7b8e1ea" />
+<img width="360" height="732" alt="v6 2 1_edittag01" src="https://github.com/user-attachments/assets/4dcb7c22-bb10-40f3-9e55-2327deffa6d5" />
+<img width="360" height="732" alt="v6 2 1_edittag02" src="https://github.com/user-attachments/assets/9f226109-bdec-4fb8-8511-28948081d38f" />
 <br><br>
 
 ### Tag examples
@@ -112,7 +115,10 @@ Displays the immutable hydrus tag.
 <br><br>
 
 ### Description
-Here you can write anything you would like about the tag, and I have also added the option to reference other tags from the wiki within it by writting said tag in between [[]], ex: [[ _some other tag_ ]].
+Here you can write anything you would like about the tag, and I have also added the option to reference other tags from the wiki within it by writting said tag in between [[]], ex: [[ _some other tag_ ]]. You can click it and it will show you the referenced tag.
+<br><br>
+<img width="360" height="732" alt="v6 2 1_tagdescription" src="https://github.com/user-attachments/assets/2f4f33fa-b84c-4c36-8af3-88c7da897006" />
+<img width="360" height="732" alt="v6 2 1_edittag01" src="https://github.com/user-attachments/assets/1ec0791d-9b10-4cf0-8eff-eeccb75bc49a" />
 <br><br>
 
 ### Aliases
